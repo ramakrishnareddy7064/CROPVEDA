@@ -1,0 +1,1 @@
+Crop Veda is an AI-powered platform using YOLOv8 for real-time crop detection. It offers organic farming guidance, AI chatbot support, and direct farmer-to-merchant connectivity, promoting sustainable agriculture, improving productivity, and bridging crop recognition with market access.
